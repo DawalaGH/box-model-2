@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Box Model Demo</title>
+    <style>
+      .box {
+        width: 200px; /* Content width */
+        height: 100px; /* Content height */
+        padding: 20px; /* Space inside the box */
+        border: 5px solid #007bff; /* Blue border */
+        margin: 30px; /* Space outside the box */
+        background-color: #f0f8ff; /* Light background */
+        color: #333;
+        font-family: Arial, sans-serif;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* For visual clarity */
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #fafafa;
+        text-align: center;
+        padding: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS Box Model Example</h1>
+
+    <div class="box">
+      Content Area
+      <br />
+      <small>(Width + Height)</small>
+    </div>
+
+    <p>
+      In the box above: <strong>Margin</strong> → Outside space,
+      <strong>Border</strong> → Blue outline, <strong>Padding</strong> → Space
+      inside the border, <strong>Content</strong> → Text & background color
+      area.
+    </p>
+  </body>
+</html>
